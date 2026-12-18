@@ -91,4 +91,4 @@ cipherkit encode --chain base64,hex --json "hi"   # includes "decode_with": ["he
 
 ## 许可
 
-Proprietary. All rights reserved. See LICENSE.
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。

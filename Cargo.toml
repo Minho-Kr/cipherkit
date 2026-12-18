@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Paste any mystery string, get it decoded automatically: multi-layer decoding with plausibility ranking"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/cipherkit"
 publish = false
 
